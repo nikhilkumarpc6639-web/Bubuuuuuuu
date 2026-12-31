@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Little Universe ❤️</title>
+<meta name="claude:search" content="A romantic twelve-chapter New Year surprise website with chapters that unlock one by one, photos, a love letter, a bucket list and a countdown.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header>
+<strong>♡ Our Little Universe</strong>
+<button class="link" id="reset">Reset Experience</button>
+<nav id="nav" aria-label="Chapters"></nav>
+<progress id="bar" max="12" value="0"></progress>
+<small id="barText"></small>
+</header>
+<main>
+<section class="page" data-page="0" hidden>
+<figure class="couple"><img data-photo="couple" src="images/couple.jpg" alt="Us"><label class="upload">Change photo<input type="file" accept="image/*" data-upload="couple"></label></figure>
+<div class="stickers"><img src="images/bear.svg" alt="Blushing bear"><img src="images/bunny.svg" alt="Blushing bunny"></div>
+<h1>Hey Bubu!</h1>
+<p class="lead">Psst... are you blushing already? 🙈</p>
+<p class="lead">Someone has a little surprise for you...<br>A tiny universe, made with lots of love, just for you.</p>
+<button class="btn" data-complete="0">Open Your Surprise ✨</button>
+</section>
+<section class="page" data-page="1" hidden>
+<h2>Our Little Memories 📸</h2>
+<p class="lead">View all four memories to continue.</p>
+<div class="grid">
+<figure class="polaroid"><img data-photo="memory1" src="images/memory1.jpg" alt="Our silly faces"><figcaption><h3>Our silly faces</h3><button class="link" data-view="0">View memory</button><p hidden>Winks, side-eyes and pouts 😜</p></figcaption><label class="upload">Change photo<input type="file" accept="image/*" data-upload="memory1"></label></figure>
+<figure class="polaroid"><img data-photo="memory2" src="images/memory2.jpg" alt="My pretty girl"><figcaption><h3>My pretty girl</h3><button class="link" data-view="1">View memory</button><p hidden>That smile gets me every time 😍</p></figcaption><label class="upload">Change photo<input type="file" accept="image/*" data-upload="memory2"></label></figure>
+<figure class="polaroid"><img data-photo="memory3" src="images/memory3.jpg" alt="Pretty in pink"><figcaption><h3>Pretty in pink</h3><button class="link" data-view="2">View memory</button><p hidden>Effortlessly beautiful 🌸</p></figcaption><label class="upload">Change photo<input type="file" accept="image/*" data-upload="memory3"></label></figure>
+<figure class="polaroid"><img data-photo="memory4" src="images/memory4.jpg" alt="My drama queen"><figcaption><h3>My drama queen</h3><button class="link" data-view="3">View memory</button><p hidden>Even your funny faces are cute 🤭</p></figcaption><label class="upload">Change photo<input type="file" accept="image/*" data-upload="memory4"></label></figure>
+</div>
+<p id="memCount" class="hint"></p>
+<button class="btn" data-complete="1" disabled>Continue</button>
+</section>
+<section class="page" data-page="2" hidden>
+<h2>365 Reasons Why I Love You ❤️</h2>
+<p class="lead">Reveal at least 5 reasons to continue.</p>
+<div class="glass"><p id="reason" class="big" aria-live="polite">Tap below for your first reason.</p><button class="btn soft" id="reveal">Reveal a reason 💌</button></div>
+<p id="reasonCount" class="hint"></p>
+<button class="btn" data-complete="2" disabled>Continue</button>
+</section>
+<section class="page" data-page="3" hidden>
+<h2>A Letter For You 💌</h2>
+<p class="lead">A few words I hope you keep close.</p>
+<button class="btn soft" id="read">Read My Letter</button>
+<article class="letter" id="letter" hidden>
+<h3>Dear Bubu,</h3>
+<p>I don't know how to put everything into words, but I want you to know something...</p>
+<p>Having you in my life makes even the simplest days feel special. Thank you for being my happiness, my favourite notification and my favourite person.</p>
+<p>I don't need a perfect year. I just hope we get to make beautiful memories together, laugh at silly things, support each other, and keep choosing each other through every season.</p>
+<p>Here's to more little moments, more adventures, and a whole lot of love.</p>
+<p>I love the way you laugh, the way you pretend to be angry, and the way one message from you can fix my whole day.</p>
+<p>When things get hard, I want to be the person you run to. When things go well, I want to be the one cheering the loudest.</p>
+<p>So stay a little longer, Bubu. Stay for the silly fights, the late calls, the shared snacks and every New Year after this one.</p>
+<p class="sign">With all my love, ❤️</p>
+</article>
+<button class="btn" data-complete="3" disabled>Continue</button>
+</section>
+<section class="page" data-page="4" hidden>
+<h2>Our 2027 Bucket List ✨</h2>
+<p class="lead">Tick at least 3 dreams to continue.</p>
+<div class="tasks">
+<label><input type="checkbox" data-task="0"><span>Watch a beautiful sunset together 🌅</span></label>
+<label><input type="checkbox" data-task="1"><span>Go on a cute date 🍰</span></label>
+<label><input type="checkbox" data-task="2"><span>Take 100 silly pictures 📸</span></label>
+<label><input type="checkbox" data-task="3"><span>Travel somewhere new ✈️</span></label>
+<label><input type="checkbox" data-task="4"><span>Make unforgettable memories ❤️</span></label>
+</div>
+<progress id="taskBar" max="5" value="0"></progress>
+<p id="taskCount" class="hint"></p>
+<button class="btn" data-complete="4" disabled>Continue</button>
+</section>
+<section class="page" data-page="5" hidden>
+<div class="stickers"><img src="images/bear.svg" alt=""></div>
+<h2>Open When You Miss Me 🥺</h2>
+<article class="letter">
+<p>Hey Bubu, so you're missing me. First, come here. Imagine the tightest hug I've got, the kind where I don't let go even when you say you can't breathe.</p>
+<p>Missing someone is a strange feeling. It's annoying and soft at the same time. But it also means we have something worth missing, and I'm so glad that something is us.</p>
+<p>Right now, do one thing for me. Scroll back to our last silly chat, look at one of our photos, or play that song that reminds you of us. Then send me a message, even if it's only a heart.</p>
+<p>Wherever I am, there's a good chance I'm thinking about you too. Probably smiling at my phone like a fool.</p>
+<p>Distance and busy days can keep us apart for a while. They don't get to change how much you matter to me.</p>
+<p class="sign">Love, always yours 💗</p>
+</article>
+<button class="btn" data-complete="5">Continue 💌</button>
+</section>
+<section class="page" data-page="6" hidden>
+<div class="stickers"><img class="photo" src="images/sad.jpg" alt=""></div>
+<h2>Open When You're Sad 🌧️</h2>
+<article class="letter">
+<p>Oh Bubu. I'm sorry today feels heavy. You don't have to pretend with me, and you don't have to explain it perfectly either.</p>
+<p>It's okay to cry. It's okay to be quiet. It's okay if all you managed today was getting through it. That still counts.</p>
+<p>Please be gentle with yourself. Drink some water, eat something you like, wrap up in something cosy and rest a little. You deserve the same kindness you give everyone else.</p>
+<p>And don't carry it alone. Call me. I can listen, I can tell you bad jokes, or we can just stay on the line saying nothing at all.</p>
+<p>This feeling is real, but it isn't the whole story. You are loved on your bright days and just as much on your grey ones.</p>
+<p class="sign">Love, always yours 💗</p>
+</article>
+<button class="btn" data-complete="6">Continue 💌</button>
+</section>
+<section class="page" data-page="7" hidden>
+<div class="stickers"><img class="photo" src="images/angry.jpg" alt=""></div>
+<h2>Open When You're Angry With Me 😤</h2>
+<article class="letter">
+<p>Okay. Deep breath. Before you block me, hear me out, my cute little volcano.</p>
+<p>If I hurt you, I'm truly sorry. I never want to be the reason your mood goes bad. Your feelings matter more to me than winning any argument.</p>
+<p>Tell me what I did, even if you think I should already know. Sometimes I'm slow, but I do want to understand, and I want to do better.</p>
+<p>Take all the time you need. Be grumpy. Ignore my memes for a bit. I'll still be right here, waiting with snacks and my most innocent face.</p>
+<p>It's never you against me. It's both of us against the problem, and then both of us sharing dessert.</p>
+<p class="sign">Love, always yours 💗</p>
+</article>
+<button class="btn" data-complete="7">Continue 💌</button>
+</section>
+<section class="page" data-page="8" hidden>
+<h2>The Love Quiz 🧠</h2>
+<p class="lead">Answer all 3 correctly.</p>
+<div class="glass quiz"><p>Who is my favourite person?</p><button class="btn soft" data-quiz="0" data-right="0">My phone 📱</button><button class="btn soft" data-quiz="0" data-right="1">Bubu 💖</button></div><div class="glass quiz"><p>Who wins our arguments?</p><button class="btn soft" data-quiz="1" data-right="1">Bubu, always 👑</button><button class="btn soft" data-quiz="1" data-right="0">Me, obviously 😎</button></div><div class="glass quiz"><p>How much do I love you?</p><button class="btn soft" data-quiz="2" data-right="0">A little 🤏</button><button class="btn soft" data-quiz="2" data-right="1">More than the whole universe 🌌</button></div>
+<button class="btn" data-complete="8" disabled>Continue</button>
+</section>
+<section class="page" data-page="9" hidden>
+<h2>Catch My Heart 💘</h2>
+<p class="lead">Tap the heart 10 times. It likes to run away.</p>
+<div class="glass arena"><button id="catch" aria-label="Catch the heart">💖</button></div>
+<figure id="reward" hidden><img src="images/guncat.jpg" alt="Cat holding a gun"><figcaption>You caught all my hearts! 🥰 They were yours anyway.</figcaption></figure>
+<p id="heartCount" class="hint"></p>
+<button class="btn" data-complete="9" disabled>Continue</button>
+</section>
+<section class="page" data-page="10" hidden>
+<h2>New Year Countdown 🎆</h2>
+<p class="lead">365 new chances to create beautiful memories together.</p>
+<div class="clock"><div class="glass"><strong id="days">00</strong>days</div><div class="glass"><strong id="hours">00</strong>hours</div><div class="glass"><strong id="minutes">00</strong>minutes</div><div class="glass"><strong id="seconds">00</strong>seconds</div></div>
+<p id="newYear" class="hint">Until 2027 begins...</p>
+<button class="btn" data-complete="10">Continue to Final Surprise</button>
+</section>
+<section class="page" data-page="11" hidden>
+<svg class="heart" viewBox="0 0 120 120" role="img" aria-label="Pumping heart"><path d="M60 105C20 78 8 58 12 38C18 10 48 12 60 34C72 12 102 10 108 38C112 58 100 78 60 105Z"/></svg>
+<h2>One More Year With Me?</h2>
+<p class="lead">I have so many memories to make with you, Bubu. You are my favourite part of every year. ❤️</p>
+<button class="btn" data-complete="11">YES, ALWAYS ❤️</button> <button class="btn soft" data-complete="11">Obviously YES 😂</button>
+<button class="btn soft" id="sayNo">No 🙈</button>
+<figure id="sticker" hidden><img src="images/cat.svg" alt="Cute cat holding a gun"><figcaption>Excuse me?? Choose again. Only YES is allowed 🔫😼</figcaption></figure>
+<p id="yes" class="big" aria-live="polite"></p>
+</section>
+</main>
+<button class="btn soft" id="music" hidden>🎵 Music on/off</button>
+<div id="toast" role="status"></div>
+<dialog id="confirm"><p>Reset all progress?</p><button class="btn soft" id="no">Keep my progress</button> <button class="btn" id="doReset">Reset</button></dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
